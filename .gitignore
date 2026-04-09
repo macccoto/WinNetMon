@@ -1,0 +1,19 @@
+# Build outputs
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.cache
+.vs/
+
+# Local / tooling
+*.pfx
+.ionide/
+
+# Snapshots / traces (if saved in repo folder by mistake)
+*.etl
+*.cap
+
+# OS
+Thumbs.db
+Desktop.ini
